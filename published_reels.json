@@ -5262,5 +5262,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-10T09:02:51.561409+00:00Z",
+    "page_id": "1350182274839663",
+    "page_name": "MindQuiz Focus",
+    "video_file": "reel_mindquiz_accordion_z_axis_heavy_equals_sign_brown_square_20261210_090248.mp4",
+    "family_id": 9,
+    "family_name": "Accordion Volume Pumps",
+    "mode": "accordion_z_axis",
+    "hero": "heavy_equals_sign",
+    "item": "brown_square",
+    "title": "MindQuiz Spotlight: Can You Catch The Mystery Target? \ud83d\udd75\ufe0f",
+    "pinned_comment": "\ud83d\udd75\ufe0f TRIVIA SPEED RUN: Did you spot the target in time? Drop your screenshot below! \ud83d\udc47 #MindQuizFocus",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

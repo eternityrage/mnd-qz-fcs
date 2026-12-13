@@ -5568,5 +5568,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-13T20:45:34.725859+00:00Z",
+    "page_id": "1350182274839663",
+    "page_name": "MindQuiz Focus",
+    "video_file": "reel_mindquiz_crossfire_6way_hexagon_ping_pong_rolled_up_newspaper_20261213_204529.mp4",
+    "family_id": 32,
+    "family_name": "Hexagonal 6-Way Crossfires",
+    "mode": "crossfire_6way_hexagon",
+    "hero": "ping_pong",
+    "item": "rolled_up_newspaper",
+    "title": "Lightning Eye Quiz: Freeze On The Winning Clue! \ud83c\udfaf",
+    "pinned_comment": "\ud83d\udd0d OBSERVATION TEST: Freeze the frame on the exact match! Drop your proof in the comments! \ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

@@ -6036,5 +6036,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-18T16:31:42.187577+00:00Z",
+    "page_id": "1350182274839663",
+    "page_name": "MindQuiz Focus",
+    "video_file": "reel_mindquiz_slot_jackpot_frenzy_twelve_thirty_cocktail_glass_20261218_163139.mp4",
+    "family_id": 25,
+    "family_name": "Casino Roulette Wheels",
+    "mode": "slot_jackpot_frenzy",
+    "hero": "twelve_thirty",
+    "item": "cocktail_glass",
+    "title": "Rapid-Fire Visual Quiz: Freeze The Target Item! \ud83c\udfaf",
+    "pinned_comment": "\ud83d\udd0d OBSERVATION TEST: Freeze the frame on the exact match! Drop your proof in the comments! \ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

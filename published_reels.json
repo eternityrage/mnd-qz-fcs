@@ -6234,5 +6234,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-20T23:52:50.021617+00:00Z",
+    "page_id": "1350182274839663",
+    "page_name": "MindQuiz Focus",
+    "video_file": "reel_mindquiz_rising_bubbles_vertical_traffic_light_woman_with_white_cane_facing_right_20261220_235245.mp4",
+    "family_id": 13,
+    "family_name": "Buoyancy Bubble Risers",
+    "mode": "rising_bubbles",
+    "hero": "vertical_traffic_light",
+    "item": "woman_with_white_cane_facing_right",
+    "title": "Spot The Target: Fast Reflex Trivia Challenge! \ud83c\udfc6",
+    "pinned_comment": "\ud83d\udd75\ufe0f TRIVIA SPEED RUN: Did you spot the target in time? Drop your screenshot below! \ud83d\udc47 #MindQuizFocus",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

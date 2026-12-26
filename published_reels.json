@@ -6720,5 +6720,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-26T12:16:12.208978+00:00Z",
+    "page_id": "1350182274839663",
+    "page_name": "MindQuiz Focus",
+    "video_file": "reel_mindquiz_spring_elastic_snap_man_kneeling_camera_with_flash_20261226_121607.mp4",
+    "family_id": 7,
+    "family_name": "Elastic Springs & Snaps",
+    "mode": "spring_elastic_snap",
+    "hero": "man_kneeling",
+    "item": "camera_with_flash",
+    "title": "Rapid-Fire Visual Quiz: Freeze The Target Item! \ud83c\udfaf",
+    "pinned_comment": "\ud83d\udd0d OBSERVATION TEST: Freeze the frame on the exact match! Drop your proof in the comments! \ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]

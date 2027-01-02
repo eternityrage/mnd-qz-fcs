@@ -7314,5 +7314,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2027-01-02T01:42:53.462316+00:00Z",
+    "page_id": "1350182274839663",
+    "page_name": "MindQuiz Focus",
+    "video_file": "reel_mindquiz_bouncing_floor_drop_otter_cross_mark_button_20270102_014249.mp4",
+    "family_id": 14,
+    "family_name": "Kinetic Floor Rebounders",
+    "mode": "bouncing_floor_drop",
+    "hero": "otter",
+    "item": "cross_mark_button",
+    "title": "Lightning Eye Quiz: Freeze On The Winning Clue! \ud83c\udfaf",
+    "pinned_comment": "\ud83d\udd0d OBSERVATION TEST: Freeze the frame on the exact match! Drop your proof in the comments! \ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
